@@ -1,13 +1,8 @@
-9·10주차 잠금 — 올릴 파일 3개
-================================
-index.html          수업 목록 (9·10주차 카드 → 🔒 잠금, 누를 수 없음)
-week09/index.html   🔒 잠금 안내 페이지
-week10/index.html   🔒 잠금 안내 페이지
+7주차 공개수업 덱 수정본
+================
+index.html          수업 목록 (7주차 카드 설명만 수정)
+week07/index.html   공개수업 프레젠테이션 (31장)
 
-[웹에서 올리기]
-1. github.com/Chou-0308/photoshop-class ▸ Add file ▸ Upload files
-2. index.html 파일 + week09 폴더 + week10 폴더를 끌어다 놓기 (폴더째!)
-3. Commit changes ▸ 1~2분 뒤 새로고침
-
-※ 이 '올리는법.txt' 는 올리지 마세요.
-※ 풀 때는 따로 드린 「잠금해제용_원본_보관.zip」 을 같은 방법으로 올리면 됩니다.
+github.com/Chou-0308/photoshop-class ▸ Add file ▸ Upload files
+▸ index.html 파일 + week07 폴더를 끌어다 놓기 (폴더째!) ▸ Commit changes
+※ 이 txt 는 올리지 마세요.
