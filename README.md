@@ -17,8 +17,16 @@
 ├── week06/index.html   6주차 · Camera Raw와 화이트밸런스
 ├── week07/index.html   7주차 · 공개수업 「애니메이션 영화 포스터 만들기」 — 첨성대 실사 + AI (1시간 · 30장)
 ├── week08/index.html   8주차 · 문자와 저작권
-├── week09/index.html   9주차 · 수행평가 대비 실전 연습
+├── week09/index.html   9주차 · 카드뉴스 만들기 연습
 ├── week10/index.html   10주차 · 1차 수행평가
+├── week11/index.html   11주차 · 스마트 오브젝트와 목업
+├── week12/index.html   12주차 · 클리핑 마스크와 펜 도구
+├── week13/index.html   13주차 · 합성한 티 안 나게 만들기
+├── week14/index.html   14주차 · 포스터 규격과 내 영화 기획
+├── week15/index.html   15주차 · 사진 찍고 시안 만들기
+├── week16/index.html   16주차 · 포스터 총연습
+├── week17/index.html   17주차 · 2차 수행평가 (애니메이션 영화 포스터)
+├── week18/index.html   18주차 · 상영회와 포트폴리오
 ├── 올리기.command      macOS 업로드 (더블클릭)
 └── 올리기.bat          Windows 업로드 (더블클릭)
 ```
